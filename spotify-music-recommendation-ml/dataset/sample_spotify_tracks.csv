@@ -1,0 +1,14 @@
+track_name,artists,track_genre,danceability,energy,loudness,speechiness,acousticness,instrumentalness,liveness,valence,tempo,duration_ms,popularity
+Shape of You,Ed Sheeran,pop,0.825,0.652,-3.183,0.08,0.581,0.0,0.093,0.931,96.0,233713,85
+Perfect,Ed Sheeran,pop,0.599,0.448,-6.312,0.023,0.163,0.0,0.106,0.168,95.0,263400,83
+Blinding Lights,The Weeknd,synth-pop,0.514,0.73,-5.934,0.059,0.001,0.0,0.089,0.334,171.0,200040,90
+Levitating,Dua Lipa,pop,0.702,0.825,-3.787,0.06,0.008,0.0,0.067,0.915,103.0,203064,88
+Stay,"The Kid LAROI, Justin Bieber",pop,0.591,0.764,-5.484,0.048,0.038,0.0,0.103,0.478,170.0,141806,86
+Someone You Loved,Lewis Capaldi,pop,0.501,0.405,-5.679,0.031,0.751,0.0,0.105,0.446,110.0,182160,84
+Believer,Imagine Dragons,rock,0.776,0.78,-4.374,0.128,0.062,0.0,0.081,0.666,125.0,204346,87
+Thunder,Imagine Dragons,rock,0.605,0.822,-4.833,0.043,0.006,0.134,0.147,0.288,168.0,187147,82
+Counting Stars,OneRepublic,pop-rock,0.664,0.705,-4.972,0.038,0.065,0.0,0.115,0.477,122.0,257840,81
+Closer,"The Chainsmokers, Halsey",electropop,0.748,0.524,-5.599,0.033,0.414,0.0,0.111,0.661,95.0,244960,85
+Happier,"Marshmello, Bastille",dance-pop,0.687,0.792,-3.589,0.045,0.191,0.0,0.167,0.671,100.0,214289,83
+Senorita,"Shawn Mendes, Camila Cabello",latin-pop,0.759,0.548,-6.049,0.029,0.039,0.0,0.082,0.749,117.0,190800,86
+Love Someone,Lukas Graham,pop,0.55,0.415,-6.557,0.027,0.161,0.0,0.108,0.161,110.0,205000,70
